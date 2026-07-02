@@ -1,0 +1,22 @@
+{
+  "name": "automation-board",
+  "version": "0.1.0",
+  "description": "Cron & workflow health dashboard components for React/Next.js — health grid, 24h timeline, flow stepper/kanban/DAG, natural-language rescheduling. Self-hosted, backend-agnostic, AI-agent-ready (ships SKILL.md).",
+  "keywords": [
+    "cron", "cron-dashboard", "cron-monitoring", "launchd", "systemd-timers",
+    "job-scheduler", "scheduler-ui", "workflow-visualization", "dag",
+    "react-flow", "nextjs", "react", "tailwindcss", "dashboard",
+    "automation", "monitoring", "healthchecks", "self-hosted", "admin-panel",
+    "ai-agents", "claude-code", "kanban", "gantt", "observability"
+  ],
+  "license": "MIT",
+  "author": "Joaquín Ruz",
+  "repository": { "type": "git", "url": "https://github.com/JoaquinRuz/automation-board" },
+  "peerDependencies": {
+    "@xyflow/react": ">=12",
+    "lucide-react": ">=0.400.0",
+    "next": ">=14",
+    "react": ">=18",
+    "tailwindcss": ">=4"
+  }
+}

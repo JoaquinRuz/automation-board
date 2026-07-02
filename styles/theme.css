@@ -1,0 +1,48 @@
+/* automation-board · dark theme tokens (Tailwind CSS v4)
+   Import AFTER tailwindcss in your globals.css:
+     @import "tailwindcss";
+     @import "../path/to/automation-board/styles/theme.css";
+   Or copy the @theme block into your own globals. */
+
+:root {
+  --bg-primary: #0a0a1a;
+  --bg-secondary: #0f0f2a;
+  --bg-card: #12122a;
+  --bg-elevated: #1a1a3a;
+  --border-glow: #00d4ff;
+  --accent-cyan: #00d4ff;
+  --accent-green: #00ff88;
+  --accent-purple: #8b5cf6;
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+}
+
+@theme inline {
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-bg-card: var(--bg-card);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-border-glow: var(--border-glow);
+  --color-accent-cyan: var(--accent-cyan);
+  --color-accent-green: var(--accent-green);
+  --color-accent-purple: var(--accent-purple);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+}
+
+.glass-panel {
+  background: rgba(18, 18, 42, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 212, 255, 0.15);
+}
+.glass-panel:hover { border-color: rgba(0, 212, 255, 0.35); }
+
+.glow-text { text-shadow: 0 0 18px rgba(0, 212, 255, 0.45); }
+
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in-up { animation: fade-in-up 0.35s ease-out; }
